@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Google Calendar Title Presets & Day Colors"
+  },
+  "extDescription": {
+    "message": "Add a preset dropdown menu to Google Calendar's title field and manually color any day cell."
+  },
+  "actionTitle": {
+    "message": "Calendar Title Presets & Day Colors"
+  },
+  "defaultPresets": {
+    "message": "Day Off|Night Shift Off|Maintenance|Clinic - Blood Test|Clinic - Follow-up"
+  },
+  "titleMenuHeader": {
+    "message": "Preset titles (or type freely)"
+  },
+  "fabTooltip": {
+    "message": "Set day cell color"
+  },
+  "popoverTitle": {
+    "message": "$DATE$ Cell Color",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      }
+    }
+  },
+  "customColorLabel": {
+    "message": "Custom color"
+  },
+  "applyBtn": {
+    "message": "Apply"
+  },
+  "clearColorBtn": {
+    "message": "Clear color"
+  },
+  "popupTitle": {
+    "message": "Calendar Title Presets & Day Colors"
+  },
+  "tabTitles": {
+    "message": "Title Presets"
+  },
+  "tabColors": {
+    "message": "Day Colors"
+  },
+  "newItemPlaceholder": {
+    "message": "Add preset title..."
+  },
+  "addBtn": {
+    "message": "Add"
+  },
+  "resetBtn": {
+    "message": "Reset defaults"
+  },
+  "savedStatus": {
+    "message": "Saved"
+  },
+  "moveUpTitle": {
+    "message": "Move up"
+  },
+  "moveDownTitle": {
+    "message": "Move down"
+  },
+  "deleteTitle": {
+    "message": "Delete"
+  },
+  "colorBtn": {
+    "message": "Color"
+  },
+  "colorEmpty": {
+    "message": "No colored dates yet. Hover the top-right corner of any day cell in Google Calendar to pick a color."
+  },
+  "clearAllBtn": {
+    "message": "Clear all"
+  },
+  "confirmClearAllBtn": {
+    "message": "Confirm clear all?"
+  },
+  "debugPrompt": {
+    "message": "Tip: Open or refresh (F5) Google Calendar first."
+  },
+  "debugConnected": {
+    "message": "Connected: detected $COUNT$ day cells ($FIRST$ ~ $LAST$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "first": {
+        "content": "$2"
+      },
+      "last": {
+        "content": "$3"
+      }
+    }
+  },
+  "debugNone": {
+    "message": "No day cells detected yet (h2=$H2$, dk=$DK$, gc=$GC$, passA=$PASSA$)",
+    "placeholders": {
+      "h2": {
+        "content": "$1"
+      },
+      "dk": {
+        "content": "$2"
+      },
+      "gc": {
+        "content": "$3"
+      },
+      "passa": {
+        "content": "$4"
+      }
+    }
+  },
+  "colorBlue": {
+    "message": "Soft Blue"
+  },
+  "colorGreen": {
+    "message": "Soft Green"
+  },
+  "colorYellow": {
+    "message": "Soft Yellow"
+  },
+  "colorOrange": {
+    "message": "Soft Orange"
+  },
+  "colorPink": {
+    "message": "Soft Pink"
+  },
+  "colorPurple": {
+    "message": "Soft Purple"
+  },
+  "colorCyan": {
+    "message": "Soft Cyan"
+  },
+  "colorRed": {
+    "message": "Soft Red"
+  },
+  "colorGray": {
+    "message": "Soft Gray"
+  },
+  "colorCream": {
+    "message": "Cream Yellow"
+  }
+}

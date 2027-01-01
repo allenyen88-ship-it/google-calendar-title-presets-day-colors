@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar Title Presets &amp; Day Colors</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="tabs">
+    <button class="tab is-active" data-tab="titles"><span data-i18n="tabTitles">常用標題</span></button>
+    <button class="tab" data-tab="colors"><span data-i18n="tabColors">格位顏色</span> <span id="colorBadge" class="badge" hidden></span></button>
+  </div>
+
+  <section id="tab-titles" class="panel">
+    <div class="add-row">
+      <input id="newItem" type="text" data-i18n-placeholder="newItemPlaceholder" placeholder="新增常用標題...">
+      <button id="addBtn" class="primary" data-i18n="addBtn">新增</button>
+    </div>
+    <ul id="list"></ul>
+    <div class="footer">
+      <button id="resetBtn" data-i18n="resetBtn">恢復預設值</button>
+      <span id="status"></span>
+    </div>
+  </section>
+
+  <section id="tab-colors" class="panel" hidden>
+    <div class="add-row">
+      <input id="colorDate" type="date">
+      <input id="customColor" type="color" value="#DBEAFE">
+      <button id="colorBtn" class="primary" data-i18n="colorBtn">上色</button>
+    </div>
+    <div id="quickSwatches" class="swatches"></div>
+    <ul id="colorList"></ul>
+    <p id="colorEmpty" class="empty" data-i18n="colorEmpty">尚未幫任何日期上色，可直接在 Google 日曆將滑鼠移到日期格右上角點選調色鈕。</p>
+    <div class="footer">
+      <button id="clearAllBtn" data-i18n="clearAllBtn">全部清除</button>
+      <span id="colorStatus" class="status"></span>
+    </div>
+    <div id="debugInfo" class="debug-info"></div>
+  </section>
+
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

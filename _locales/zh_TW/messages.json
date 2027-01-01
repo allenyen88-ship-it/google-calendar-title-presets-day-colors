@@ -1,0 +1,143 @@
+{
+  "extName": {
+    "message": "Google 日曆常用標題與格位上色"
+  },
+  "extDescription": {
+    "message": "在 Google 日曆的新增標題輸入欄提供常用項目下拉選單，並可手動幫特定日期整格上色。"
+  },
+  "actionTitle": {
+    "message": "日曆標題與格位顏色設定"
+  },
+  "defaultPresets": {
+    "message": "日班休假|夜班休假|機電保養|診所-抽血|診所-回診"
+  },
+  "titleMenuHeader": {
+    "message": "常用標題（可直接輸入其他內容）"
+  },
+  "fabTooltip": {
+    "message": "設定此日格位顏色"
+  },
+  "popoverTitle": {
+    "message": "$DATE$ 格位顏色",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      }
+    }
+  },
+  "customColorLabel": {
+    "message": "自訂顏色"
+  },
+  "applyBtn": {
+    "message": "套用"
+  },
+  "clearColorBtn": {
+    "message": "清除顏色"
+  },
+  "popupTitle": {
+    "message": "日曆標題與格位顏色設定"
+  },
+  "tabTitles": {
+    "message": "常用標題"
+  },
+  "tabColors": {
+    "message": "格位顏色"
+  },
+  "newItemPlaceholder": {
+    "message": "新增常用標題..."
+  },
+  "addBtn": {
+    "message": "新增"
+  },
+  "resetBtn": {
+    "message": "恢復預設值"
+  },
+  "savedStatus": {
+    "message": "已儲存"
+  },
+  "moveUpTitle": {
+    "message": "上移"
+  },
+  "moveDownTitle": {
+    "message": "下移"
+  },
+  "deleteTitle": {
+    "message": "刪除"
+  },
+  "colorBtn": {
+    "message": "上色"
+  },
+  "colorEmpty": {
+    "message": "尚未幫任何日期上色，可直接在 Google 日曆將滑鼠移到日期格右上角點選調色鈕。"
+  },
+  "clearAllBtn": {
+    "message": "全部清除"
+  },
+  "confirmClearAllBtn": {
+    "message": "確定全部清除？"
+  },
+  "debugPrompt": {
+    "message": "提示：請先開啟或重新整理（F5）Google 日曆分頁"
+  },
+  "debugConnected": {
+    "message": "已連線日曆：偵測到 $COUNT$ 個日期格（$FIRST$ ~ $LAST$）",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "first": {
+        "content": "$2"
+      },
+      "last": {
+        "content": "$3"
+      }
+    }
+  },
+  "debugNone": {
+    "message": "尚未偵測到日期格（h2=$H2$, dk=$DK$, gc=$GC$, passA=$PASSA$）",
+    "placeholders": {
+      "h2": {
+        "content": "$1"
+      },
+      "dk": {
+        "content": "$2"
+      },
+      "gc": {
+        "content": "$3"
+      },
+      "passa": {
+        "content": "$4"
+      }
+    }
+  },
+  "colorBlue": {
+    "message": "淡藍"
+  },
+  "colorGreen": {
+    "message": "淡綠"
+  },
+  "colorYellow": {
+    "message": "淡黃"
+  },
+  "colorOrange": {
+    "message": "淡橘"
+  },
+  "colorPink": {
+    "message": "淡粉"
+  },
+  "colorPurple": {
+    "message": "淡紫"
+  },
+  "colorCyan": {
+    "message": "淡青"
+  },
+  "colorRed": {
+    "message": "淡紅"
+  },
+  "colorGray": {
+    "message": "淡灰"
+  },
+  "colorCream": {
+    "message": "奶油黃"
+  }
+}
