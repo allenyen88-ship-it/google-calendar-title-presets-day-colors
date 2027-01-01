@@ -9,7 +9,7 @@
     return fallback == null ? '' : fallback;
   }
 
-  const FALLBACK_ITEMS = ['日班休假', '夜班休假', '機電保養', '診所-抽血', '診所-回診'];
+  const FALLBACK_ITEMS = ['日班休假', '夜班休假', '機電保養', '在這裡輸入'];
   const items = t('defaultPresets', null, '').split('|').map((s) => s.trim()).filter(Boolean);
 
   globalThis.GCAL_TITLE_PRESET_DEFAULTS = {

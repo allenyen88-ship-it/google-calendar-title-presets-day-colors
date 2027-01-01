@@ -9,7 +9,7 @@
     "message": "Calendar Title Presets & Day Colors"
   },
   "defaultPresets": {
-    "message": "Day Off|Night Shift Off|Maintenance|Clinic - Blood Test|Clinic - Follow-up"
+    "message": "Day Off|Night Shift Off|Maintenance|Type here"
   },
   "titleMenuHeader": {
     "message": "Preset titles (or type freely)"
